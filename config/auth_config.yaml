@@ -1,0 +1,17 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@company.com
+      name: Admin User
+      password: $2b$12$w1iuR7t9gE.N9O7AWALFFeQ.A/Yuq/IpMyOHtfhwm3zM5N5D9bC.i  # password = "admin123"
+    hr_manager:
+      email: hr@company.com
+      name: HR Manager
+      password: $2b$12$w1iuR7t9gE.N9O7AWALFFeQ.A/Yuq/IpMyOHtfhwm3zM5N5D9bC.i   # password = "hrpass"
+cookie:
+  expiry_days: 1
+  key: some_random_key_here_12345
+  name: attrition_auth
+preauthorized:
+  emails:
+    - newuser@company.com

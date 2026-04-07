@@ -1,0 +1,20 @@
+data:
+  raw_path: "data/raw/hr_attrition.csv"
+  processed_path: "data/processed/attrition_processed.csv"
+  synthetic: true
+  synthetic_size: 1470
+
+model:
+  n_estimators: 200
+  max_depth: 6
+  learning_rate: 0.05
+  subsample: 0.8
+  colsample_bytree: 0.8
+  random_state: 42
+
+training:
+  test_size: 0.2
+  use_smote: true
+
+output:
+  model_dir: "models/"

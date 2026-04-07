@@ -1,0 +1,4 @@
+Age,MonthlyIncome,JobSatisfaction,OverTime,YearsAtCompany,TotalWorkingYears,Department,JobRole,NumCompaniesWorked,YearsSinceLastPromotion,WorkLifeBalance,EnvironmentSatisfaction,RelationshipSatisfaction,StockOptionLevel,TrainingTimesLastYear
+30,5000,3,No,5,10,Sales,Sales Executive,2,2,2,3,3,1,2
+45,7000,2,Yes,12,25,Research & Development,Manager,1,8,1,2,2,2,1
+25,3500,4,No,1,3,Human Resources,Human Resources,0,0,3,4,4,0,3
